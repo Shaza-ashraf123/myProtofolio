@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaza Ashraf Portfolio</title>
+
+    <style>
+         :root {
+            --bg: #0f172a;
+            --text: #fff;
+            --main: #00d4ff;
+            --card: rgba(255, 255, 255, 0.08);
+        }
+        
+        .light {
+            --bg: #f8fafc;
+            --text: #111;
+            --card: rgba(0, 0, 0, 0.05);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            font-size: 20px;
+        }
+        /* Navbar */
+        
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 60px;
+            display: flex;
+            justify-content: space-between;
+            background: var(--card);
+            backdrop-filter: blur(10px);
+            font-size: 18px;
+            z-index: 1000;
+        }
+        
+        nav a {
+            color: var(--text);
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        /* spacing fix for fixed navbar */
+        
+        section {
+            padding: 120px 12% 100px;
+            scroll-margin-top: 100px;
+        }
+        /* Hero */
+        
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin: 10px 0;
+        }
+        
+        .hero p {
+            font-size: 24px;
+            opacity: 0.8;
+        }
+        /* Profile */
+        
+        .profile {
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid var(--main);
+        }
+        
+        .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+        /* Grid */
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        /* Card */
+        
+        .card {
+            background: var(--card);
+            padding: 25px;
+            border-radius: 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+        }
+        /* Button */
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 18px;
+            background: var(--main);
+            color: black;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 12px;
+            font-size: 16px;
+        }
+        /* Contact fix */
+        
+        #contact p {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+        /* Footer */
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--card);
+            font-size: 16px;
+        }
+        
+        a {
+            color: var(--main);
+        }
+        /* responsive */
+        
+        @media(max-width:768px) {
+            nav {
+                padding: 15px 20px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div><b>Shaza Ashraf</b></div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="profile">
+            <img src="mypicture.jpg">
+        </div>
+
+        <div>
+            <h1>Shaza Ashraf Ramadan</h1>
+            <p>Full Stack ASP.NET Developer</p>
+            <a href="cv.docx" class="btn" download>Download CV</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Full Stack ASP.NET Developer with strong experience in backend development using ASP.NET Core, C#, and SQL Server. Passionate about building scalable web applications and solving complex problems.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Backend</h3>
+                ASP.NET Core, C#, MVC, REST API, LINQ
+            </div>
+
+            <div class="card">
+                <h3>Database</h3>
+                SQL Server, Entity Framework, Query Optimization
+            </div>
+
+            <div class="card">
+                <h3>Frontend</h3>
+                HTML, CSS, JavaScript, Bootstrap
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                Git, GitHub, ServiceNow, Postman
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section>
+        <h2>Experience</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>ServiceNow Developer</h3>
+                Improved workflow efficiency by 40%
+            </div>
+
+            <div class="card">
+                <h3>Full Stack Trainee (DEPI)</h3>
+                Built full stack apps using ASP.NET Core
+            </div>
+
+            <div class="card">
+                <h3>Backend Trainee (ITI)</h3>
+                Optimized database performance
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Student Link Chance</h3>
+                AI platform for internship matching.
+                <br>
+                <a href="https://github.com/Shaza-ashraf123" class="btn">GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>CNN News Widget</h3>
+                ServiceNow widget for live news.
+                <br>
+                <a href="https://github.com/Shaza-ashraf123" class="btn">GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>Hospital Management System</h3>
+                Role-based CRUD system.
+                <br>
+                <a href="https://github.com/Shaza-ashraf123" class="btn">GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>Modern Style Project</h3>
+                Modern UI CRUD design.
+                <br>
+                <a href="https://github.com/Shaza-ashraf123/modern_style" class="btn">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>📞 01155407127</p>
+        <p>📧 shazaashraframada@gmail.com</p>
+        <p>
+            🔗
+            <a href="https://www.linkedin.com/in/shaza-ashraf/">LinkedIn</a> |
+            <a href="https://github.com/Shaza-ashraf123">GitHub</a>
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Shaza Ashraf
+    </footer>
+
+</body>
+
+</html>
